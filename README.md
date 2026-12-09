@@ -1,7 +1,7 @@
 <!-- Before publishing: validate the Windows installer, confirm ROM/module links, firmware and checksum. -->
 
 <p align="center">
-  <img src="screenshots/banner.jpg" alt="XOS — Made by DevHiOliveira" width="100%" />
+  <img src="screenshots/banner.png" alt="XOS — Made by DevHiOliveira" width="100%" />
 </p>
 
 <h1 align="center">XOS 15</h1>
