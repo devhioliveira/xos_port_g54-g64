@@ -1,305 +1,348 @@
-<h1 align="center">📱 XOS 15.0.3.127 Stable – Moto G54 5G - Moto G64 5G</h1>
+<!-- Before publishing: validate the Windows installer, confirm ROM/module links, firmware and checksum. -->
 
 <p align="center">
-  <img src="screenshots/banner.jpg" alt="XOS 15 Banner" />
+  <img src="screenshots/banner.jpg" alt="XOS — Made by DevHiOliveira" width="100%" />
+</p>
+
+<h1 align="center">XOS 15</h1>
+<h3 align="center">Rebuilt from the ground up.<br>Reconstruída do zero.</h3>
+
+<p align="center">Moto G54 5G · Moto G64 5G</p>
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1wR501wzH3F05_HFIYOVw0Ua9hGshOV8C/view?usp=sharing"><b>Download XOS</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/devhioliveira/xos_port_g54-g64/releases">Releases</a> &nbsp;·&nbsp;
+  <a href="https://t.me/devhisupport">Support</a>
 </p>
 
 <p align="center">
-  <b>Firmware Required:</b> V1TDS35H.83-20-5-6<br>
-  <b>Version:</b> 15.0.3.127 EU Stable<br>
-  <b>Base Device:</b> Infinix Note 40 5G<br>
+  <a href="#english"><b>English</b></a> &nbsp;|&nbsp;
+  <a href="#português-brasil"><b>Português (Brasil)</b></a> &nbsp;|&nbsp;
+  <a href="#gallery--galeria">Gallery / Galeria</a>
 </p>
 
 ---
 
-## ✨ Features & Improvements
+## English
+
+### Familiar in every way. New from the ground up.
+
+XOS is back. Completely rebuilt from scratch by DevHiOliveira, with the original XOS experience, refined performance and thoughtful improvements for your Moto.
+
+<table>
+  <tr>
+    <td width="50%" align="center"><h2>60 FPS</h2><b>Native Infinix camera</b><br>Maximum image quality. Fluid video.</td>
+    <td width="50%" align="center"><h2>DT2W</h2><b>Exclusive to this port</b><br>Two taps. Display on.</td>
+  </tr>
+  <tr>
+    <td align="center"><h2>Rebuilt</h2><b>A whole new port</b><br>Developed entirely from scratch.</td>
+    <td align="center"><h2>Completer</h2><b>More XOS. Your choice.</b><br>An optional companion module.</td>
+  </tr>
+</table>
+
+### Designed to feel like XOS.
+
+<p align="center">
+  <img src="screenshots/home.jpg" alt="Home screen" width="30%" />
+  <img src="screenshots/qs.jpg" alt="Quick Settings" width="30%" />
+  <img src="screenshots/dynamicbar.jpg" alt="Dynamic Bar" width="30%" />
+</p>
+
+Flagship animations, Dynamic Bar, Game Mode with Turbo Mode, native Infinix camera with 2K and 60 FPS recording support, and a responsive interface with system and Wi-Fi optimizations. Google Play Store is preinstalled.
 
 <details>
-<summary><b>Click to expand</b></summary>
+<summary><b>What works</b></summary>
 
-### ✔ What’s Working
-- Fingerprint sensor
-- Bluetooth
-- Wi-Fi
-- SIM card (calls and mobile data)
-- Mobile hotspot
-- Display brightness control
-- Audio (speaker and microphone)<br>
-<b>In short: all core features are fully functional.</b>
-
-### 🚀 Enhancements
-- Removed AOD (not needed for IPS panels)
-- Added Transsion Flagship (XOS) – credit: @nyello08
-- Flagship Animations Enabled – credit: @nyello08
-- Preferred Network 4G/5G Enabled – credit: @devhioliveira10 made the changes, and @Not_psyco discovered the solution and helped
-- Lockscreen Wallpaper Fixed – credit: @devhioliveira10
-- Included OrangeFox (OFOX) – credit: @ussr_1674 (Soviet)
-- Removed HBM mode (not needed for IPS panels) - credit: @devhioliveira10
-- removed sar support to improve wifi performance – credit: @devhioliveira10
-
-## ✨ Features
-
-- 🧩 System experience preserved as close as possible to the original XOS  
-- 🎮 Game Mode with Turbo Mode fully integrated  
-- 📦 Extras folder including useful modules and applications  
-- 📊 Dynamic Bar support  
-- 📷 2K camera recording support
-- ✅ Play Integrity fix  
-- 🧩 Pixel & property spoofing  
-- ⚙️ Per-app spoofing manager  
-- ☁️ Google Photos unlimited backup  
-- 🧰 Payload dumper integration  
-- 🎮 Unlock high-FPS modes in games  
-- 🧾 Modify application data files safely  
-
-- 🤖 **Infinix AI Features**
-  - **Folax Smart Touch**
-  - **Call Assistant** – real-time AI translation, automatic call summaries, and AI call answering
-  - **Social Assistant** – two-way translation and call summaries for social scenarios
-  - **Writing Assistant** – rewrite text, fix spelling and grammar, generate summaries, and perform research
-  - **Recording Summary** – transcribe recordings into text and generate summaries
-  - **AI Visual Enhancer** – intelligently enhances low-resolution videos for a clearer viewing experience
-
-- ⚡ Highly optimized system with excellent performance and stability
+- Fingerprint sensor, Wi-Fi and Bluetooth
+- SIM calls, mobile data and hotspot
+- Display brightness, speakers and microphone
+- Double Tap to Wake (DT2W)
 
 </details>
 
----
-
-## 🐞 Known Bugs
-- DT2W / R2W / ST2W *(Moto side)*
-
----
-
-## 📖 Notes
-
 <details>
-  <summary><b>Click to expand</b></summary>
+<summary><b>Discover Infinix AI</b></summary>
 
-- Always back up your data before flashing. If something goes wrong, it’s better to lose time than lose data — corporate wisdom.
+- **Folax Smart Touch** — smart touch features.
+- **Call Assistant** — real-time translation, summaries and AI call answering.
+- **Social Assistant** — two-way translation and call summaries.
+- **Writing Assistant** — rewriting, proofreading, summaries and research.
+- **Recording Summary** — transcription and summaries.
+- **AI Visual Enhancer** — improved clarity for low-resolution videos.
 
-- Some useful applications are available in the Extras folder.
-
-- The default Infinix camera is available in the Extras folder on Google Drive.
-Both HIOS/XOS stock cameras have lower image quality and are unable to record at 60 FPS due to compatibility limitations.
-For the best possible quality and proper 60 FPS recording, it is recommended to use GCam.
-
-- Google Play Store comes **preinstalled by default**.
-
-- To ensure the **integrity system works properly**, please download **KaoriosToolbox.apk** from the **Extras** folder on Google Drive.  
-  With Kaorios Toolbox, you can customize several system options — explore at your own risk (and enjoyment).
+Availability may vary with installed components, region, language and connectivity.
 
 </details>
 
----
+### Download
 
-## ⏳ Changelogs
+| | Details |
+| :--- | :--- |
+| Version | XOS 15.0.3.127 EU Stable |
+| Devices | Moto G54 5G / Moto G64 5G |
+| Required firmware | `V1TDS35H.83-20-5-6` |
+| Base device | Infinix Note 40 5G |
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1wR501wzH3F05_HFIYOVw0Ua9hGshOV8C/view?usp=sharing"><b>Download ROM · Google Drive</b></a><br>
+  <a href="https://github.com/devhioliveira/xos_port_g54-g64/releases">GitHub Releases</a>
+</p>
+
+**MD5:** `a2a75703ffcaac7765e15fcaa69f6098`
+
+Verify the archive checksum before installing.
+
+### Installation
+
+> [!WARNING]
+> A clean installation erases your personal data and changes system security protections. Back up everything first. An unlocked bootloader and the required firmware are mandatory. Use only a validated installer for your device.
 
 <details>
-  <summary><b>Click to expand</b></summary>
+<summary><b>Windows</b> — Platform-Tools included</summary>
 
-### 📱 XOS v15 | PORT  
-**Moto G54 5G / Moto G64 5G**  
-**Last Updated:** 05/01/2026  
+1. Extract the complete ROM ZIP. Fastboot is already included for Windows; no separate Platform-Tools download is required.
+2. Boot your phone into fastboot mode and connect it to your PC. Disconnect any other Android devices.
+3. Open `install-windows.bat` and follow the on-screen instructions.
 
----
-
-## 🇧🇷 PT-BR — Changelog (Nova Atualização)
-
-### 🔧 Instalação
-- A XOS agora pode ser instalada diretamente pelo **recovery** ou via **ADB sideload**.  
-- O método via recovery/ADB sideload é o **recomendado**, pois utiliza um processo mais seguro, evitando problemas recorrentes em vários Moto G54, como:
-  - Falha de boot  
-  - Falta de espaço para flash da partição `system_ext`
-
-### 🧹 Apps e Modularização
-- Diversos aplicativos foram removidos do sistema base e tornados **opcionais**.  
-- O pacote de download inclui:
-  - ZIP principal da **XOS Port**
-  - Pasta **Extras**, contendo:
-    - Aplicativos originais da Infinix  
-    - Apps úteis  
-    - Módulos adicionais  
-
-### 🧱 Base do Sistema
-- A versão base da XOS não foi atualizada devido à **instabilidade das versões mais recentes**.  
-- A base atual foi mantida, porém com:
-  - Aplicativos atualizados  
-  - Recursos e ajustes internos revisados  
-
-### 🚀 Estabilidade e Recursos
-- Sistema mais estável e com mais recursos.  
-- Melhorias aplicadas em:
-  - Animações do sistema  
-  - Dynamic Bar  
-  - Página de Configurações  
-  - Wi-Fi  
-  - Bateria  
-  - NFC  
-
-### 🔐 Segurança e Root
-- **Strong Integrity** passando por padrão.  
-- **KernelSU Next** incluído por padrão.
-
-### 🧰 Extras
-- **KaoriosToolBox** adicionado.  
-  - Para habilitar benefícios como FPS desbloqueado, Strong Integrity e Google Fotos ilimitado, instale o APK presente na pasta **Extras**.  
-  - Para utilizar o contador de FPS e recursos avançados, é necessário conceder **permissão de Superusuário**.
-
----
-
-## 🇺🇸 English — Changelog (New Update)
-
-### 🔧 Installation
-- XOS can now be flashed directly via **recovery** or **ADB sideload**.  
-- The recovery/ADB sideload method is **recommended**, as it provides a safer installation process and prevents common issues reported on several Moto G54 devices, such as:
-  - Boot failures  
-  - Insufficient space to flash the `system_ext` partition  
-
-### 🧹 Apps and Modularity
-- Many applications were removed from the base system and made **optional**.  
-- The download package includes:
-  - Main **XOS Port ZIP**
-  - **Extras** folder containing:
-    - Original Infinix applications  
-    - Useful apps  
-    - Additional modules  
-
-### 🧱 System Base
-- The XOS base version was not updated due to **stability issues in newer releases**.  
-- The current base was kept, but with:
-  - Updated applications  
-  - Revised features and internal improvements  
-
-### 🚀 Stability and Features
-- The system is now more stable and includes additional features.  
-- Improvements were made to:
-  - System animations  
-  - Dynamic Bar  
-  - Settings page  
-  - Wi-Fi  
-  - Battery  
-  - NFC  
-
-### 🔐 Security and Root
-- **Strong Integrity** passes by default.  
-- **KernelSU Next** is included by default.
-
-### 🧰 Extras
-- **KaoriosToolBox** has been added.  
-  - To enable features such as Unlocked FPS, Strong Integrity, and Unlimited Google Photos, install the APK available in the **Extras** folder.  
-  - Superuser permission is required to use the FPS overlay and advanced features.
+If the phone is not detected, check your Motorola USB drivers.
 
 </details>
 
----
-
-## 📥 Installation Guide
-
 <details>
-<summary><b>Port Flashing</b></summary>
+<summary><b>Linux</b> — Install fastboot first</summary>
 
-### Method 1: Recovery Installation (Recommended)
+Install the required tools for your distribution:
 
-> ⚠️ **IMPORTANT:** This port **REQUIRES a custom recovery**.  
-> Stock recovery **will NOT work**. If you are not using a custom recovery, **do not even try**.
+**Debian / Ubuntu**
 
-You must install this port using **one of the supported custom recoveries**:
-- **[TWRP](https://drive.google.com/file/d/1bze5K3uk-C6TAVPXHJ0VLOoNIYIx-OLs/view?usp=drive_link)**
-- **[OrangeFox (OFOX)](https://drive.google.com/file/d/1guAN3IIYP-t-NAWYXJnsPundINDVaWDf/view?usp=drivesdk)**
-- **[PitchBlack Recovery (PBRP)](https://drive.google.com/file/d/1XEPGRTUcHspBFpv5jv2xCs8_LtKhH9L0/view?usp=drivesdk)**
+```bash
+sudo apt update
+sudo apt install fastboot
+```
 
-Installation steps:
+**Arch Linux**
 
-1. Boot your device into **custom recovery mode** (TWRP / OFOX / PBRP).
-2. Perform a **Format Data** to ensure a clean installation.
-3. Reboot back into **custom recovery mode**.
-4. Copy the **XOS ZIP** to your internal storage.
-5. Go to **Install**, select the ZIP file, and **swipe to confirm** the flash.
+```bash
+sudo pacman -S android-tools
+```
 
-If you are unable to copy the file to internal storage, you can alternatively use:
-- **USB OTG**
-- **MicroSD card** (if supported by your device)
+Extract the ROM ZIP, boot your phone into fastboot mode and connect it to your PC. Disconnect any other Android devices. Open a terminal in the extracted folder and run:
 
----
+```bash
+bash install-linux.sh
+```
 
-### Method 2: ADB Sideload (Custom Recovery Required)
+Follow the on-screen instructions.
 
-ADB Sideload is also supported, but **still requires a custom recovery**:
-
-1. Boot your device into **custom recovery mode**.
-2. Navigate to **ADB Sideload**  
-   > The location of this option may vary depending on the recovery.  
-   > In **TWRP**, go to **Advanced → ADB Sideload**.
-3. On your PC terminal, run:
-   ```bash
-   adb sideload <drag and drop the XOS ZIP here>
-   ```
-4. Wait for the flashing process to complete, then reboot the system.
 </details>
 
+Once installation completes without errors, confirm the data wipe with `Y` when switching ROMs, then confirm the reboot with `Y`. Never disconnect the phone during installation. If flashing fails or an unexpected warning appears, do not reboot into Android; contact support.
+
+### XOS Completer. More, when you want it.
+
+Enjoy XOS as it is, or install the optional XOS Completer module to bring back additional original XOS components. No Extras folder is needed.
+
+1. Install [KernelSU Manager v3.3.1](https://github.com/tiann/KernelSU/releases/tag/v3.3.1) and verify that KernelSU is active.
+2. Install [Meta Magic Mount RS v4.2.0](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/tag/v4.2.0) through KernelSU.
+3. Install [XOS Completer](https://drive.google.com/file/d/10hdUdDCIqgSHlohwasqLBWzfC1ji5AlE/view?usp=sharing) through KernelSU. Reboot as requested by each module.
+
+XOS Completer is also available through [Releases](https://github.com/devhioliveira/xos_port_g54-g64/releases) when published. Root and modules may affect app compatibility and security.
+
+### The people behind XOS.
+
+**EzerMod (@G54USERY)** — For starting the original XOS port.
+
+**DevHiOliveira (@devhioliveira10)** — Sole developer of this entirely rebuilt port.
+
+**To the community. Thank you.**
+
+After I discontinued the original port, you kept asking for XOS to return. Your support inspired me to buy another Moto G54 and rebuild it from scratch. This release is for everyone who kept XOS alive. Thank you for believing in the project.
+
+— DevHiOliveira
+
+[Telegram Support](https://t.me/devhisupport) · [DevHi Channel](https://t.me/devhi00) · [Gallery](#gallery--galeria)
+
 ---
 
-## 📡 Credits
-Huge thanks to all contributors and supporters:
+## Português (Brasil)
 
-- @G54USERY (EzerMod) – For starting this project  
-- @devhioliveira10 (DevHiOliveira) – Performed multiple bug fixes and made XOS stable and solid  
-- @nyello08 – Added Transsion Flagship (XOS) features and enabled flagship animations
-- @Kousei_jp - Thank you for providing the Kaorios Toolbox.
-- @ussr_1674 – Thanks you for providing the custom recoveries
+### A XOS que você conhece. Inteiramente nova.
 
-❤️ And to the community that helped make XOS a stable and reliable port.
----
+A XOS está de volta. Reconstruída do zero por DevHiOliveira, com a experiência original da XOS, desempenho refinado e melhorias pensadas para o seu Moto.
 
-## 💬 Support
-For issues, discussions, or reports:
-Talk to us at
-https://t.me/devhioliveirasupport
-https://t.me/MotorolaMotoG54PortsBR/
+<table>
+  <tr>
+    <td width="50%" align="center"><h2>60 FPS</h2><b>Câmera nativa da Infinix</b><br>Máxima qualidade. Vídeos fluidos.</td>
+    <td width="50%" align="center"><h2>DT2W</h2><b>Exclusividade deste port</b><br>Dois toques. Tela acesa.</td>
+  </tr>
+  <tr>
+    <td align="center"><h2>Do zero</h2><b>Um port completamente novo</b><br>Reconstruído em sua totalidade.</td>
+    <td align="center"><h2>Completer</h2><b>Mais XOS. Sua escolha.</b><br>Um módulo complementar opcional.</td>
+  </tr>
+</table>
 
----
+### A essência da XOS, em cada detalhe.
 
-## 📸 Screenshots
-
-### 🪟 QS panel
 <p align="center">
-  <img src="screenshots/qs.jpg" width="45%" />
-  <img src="screenshots/notifications.jpg" width="45%" />
+  <img src="screenshots/home.jpg" alt="Tela inicial" width="30%" />
+  <img src="screenshots/qs.jpg" alt="Configurações rápidas" width="30%" />
+  <img src="screenshots/dynamicbar.jpg" alt="Dynamic Bar" width="30%" />
 </p>
 
-### 🏠 Homescreen & Lockscreen
+Animações flagship, Dynamic Bar, Game Mode com Turbo Mode, câmera nativa da Infinix com suporte à gravação em 2K e 60 FPS, além de uma interface responsiva com otimizações de sistema e Wi-Fi. A Google Play Store já vem instalada.
+
+<details>
+<summary><b>O que funciona</b></summary>
+
+- Sensor de impressão digital, Wi-Fi e Bluetooth
+- Chamadas, dados móveis e roteador Wi-Fi
+- Controle de brilho, alto-falantes e microfone
+- Double Tap to Wake (DT2W)
+
+</details>
+
+<details>
+<summary><b>Conheça a IA da Infinix</b></summary>
+
+- **Folax Smart Touch** — recursos inteligentes por toque.
+- **Call Assistant** — tradução em tempo real, resumos e atendimento por IA.
+- **Social Assistant** — tradução bidirecional e resumos de chamadas.
+- **Writing Assistant** — reescrita, correção, resumos e pesquisas.
+- **Recording Summary** — transcrição e resumos de gravações.
+- **AI Visual Enhancer** — aprimoramento de vídeos em baixa resolução.
+
+A disponibilidade pode variar conforme os componentes instalados, região, idioma e conexão.
+
+</details>
+
+### Download
+
+| | Detalhes |
+| :--- | :--- |
+| Versão | XOS 15.0.3.127 EU Stable |
+| Dispositivos | Moto G54 5G / Moto G64 5G |
+| Firmware necessário | `V1TDS35H.83-20-5-6` |
+| Dispositivo base | Infinix Note 40 5G |
+
 <p align="center">
-  <img src="screenshots/home.jpg" width="45%" />
-  <img src="screenshots/lockscreen.jpg" width="45%" />
+  <a href="https://drive.google.com/file/d/1wR501wzH3F05_HFIYOVw0Ua9hGshOV8C/view?usp=sharing"><b>Baixar ROM · Google Drive</b></a><br>
+  <a href="https://github.com/devhioliveira/xos_port_g54-g64/releases">GitHub Releases</a>
 </p>
 
-### 📶 Security & Network
+**MD5:** `a2a75703ffcaac7765e15fcaa69f6098`
+
+Verifique o checksum do arquivo antes da instalação.
+
+### Instalação
+
+> [!WARNING]
+> Uma instalação limpa apaga seus dados pessoais e altera proteções de segurança do sistema. Faça backup antes de começar. É obrigatório ter o bootloader desbloqueado e o firmware necessário. Utilize apenas um instalador validado para seu aparelho.
+
+<details>
+<summary><b>Windows</b> — Platform-Tools incluído</summary>
+
+1. Extraia todo o ZIP da ROM. O fastboot já vem incluído para Windows; não é necessário baixar o Platform-Tools separadamente.
+2. Inicie o celular no modo fastboot e conecte-o ao PC. Desconecte outros dispositivos Android.
+3. Abra `install-windows.bat` e siga as instruções na tela.
+
+Se o celular não for reconhecido, verifique os drivers USB da Motorola.
+
+</details>
+
+<details>
+<summary><b>Linux</b> — Instale o fastboot primeiro</summary>
+
+Instale as ferramentas necessárias para sua distribuição:
+
+**Debian / Ubuntu**
+
+```bash
+sudo apt update
+sudo apt install fastboot
+```
+
+**Arch Linux**
+
+```bash
+sudo pacman -S android-tools
+```
+
+Extraia o ZIP da ROM, inicie o celular no modo fastboot e conecte-o ao PC. Desconecte outros dispositivos Android. Abra o terminal na pasta extraída e execute:
+
+```bash
+bash install-linux.sh
+```
+
+Siga as instruções na tela.
+
+</details>
+
+Após a conclusão sem erros, confirme a limpeza de dados com `Y` ao trocar de ROM e, em seguida, confirme a reinicialização com `Y`. Nunca desconecte o celular durante a instalação. Se o flash falhar ou aparecer um aviso inesperado, não reinicie no Android; procure o suporte.
+
+### XOS Completer. Mais, quando você quiser.
+
+Aproveite a XOS como ela é ou instale o módulo opcional XOS Completer para recuperar componentes adicionais da XOS original. Não é mais necessária uma pasta Extras.
+
+1. Instale o [KernelSU Manager v3.3.1](https://github.com/tiann/KernelSU/releases/tag/v3.3.1) e verifique se o KernelSU está ativo.
+2. Instale o [Meta Magic Mount RS v4.2.0](https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/tag/v4.2.0) pelo KernelSU.
+3. Instale o [XOS Completer](https://drive.google.com/file/d/10hdUdDCIqgSHlohwasqLBWzfC1ji5AlE/view?usp=sharing) pelo KernelSU. Reinicie conforme solicitado por cada módulo.
+
+O XOS Completer também estará disponível em [Releases](https://github.com/devhioliveira/xos_port_g54-g64/releases) quando publicado. Root e módulos podem afetar a compatibilidade de aplicativos e a segurança.
+
+### Quem está por trás da XOS.
+
+**EzerMod (@G54USERY)** — Por iniciar o port original da XOS.
+
+**DevHiOliveira (@devhioliveira10)** — Único desenvolvedor deste port inteiramente reconstruído.
+
+**À comunidade. Muito obrigado.**
+
+Depois que descontinuei o port original, vocês continuaram pedindo a volta da XOS. O apoio de vocês me motivou a comprar outro Moto G54 e reconstruir tudo do zero. Este lançamento é para todos que mantiveram a XOS viva. Obrigado por acreditarem no projeto.
+
+— DevHiOliveira
+
+[Suporte no Telegram](https://t.me/devhisupport) · [Canal DevHi](https://t.me/devhi00) · [Galeria](#gallery--galeria)
+
+---
+
+## Gallery / Galeria
+
+<p align="center"><b>Get to know XOS. Conheça a XOS.</b></p>
+
+### Quick Settings & Notifications / Configurações rápidas e notificações
+
 <p align="center">
-  <img src="screenshots/security.jpg" width="45%" />
-  <img src="screenshots/network.jpg" width="45%" />
+  <img src="screenshots/qs.jpg" alt="Quick Settings" width="45%" />
+  <img src="screenshots/notifications.jpg" alt="Notifications" width="45%" />
 </p>
 
-### 🎧 Dynamic Bar & Apps
+### Home & Lock Screen / Tela inicial e de bloqueio
+
 <p align="center">
-  <img src="screenshots/dynamicbar.jpg" width="45%" />
-  <img src="screenshots/apps.jpg" width="45%" />
+  <img src="screenshots/home.jpg" alt="Home screen" width="45%" />
+  <img src="screenshots/lockscreen.jpg" alt="Lock screen" width="45%" />
+</p>
+
+### Security & Network / Segurança e rede
+
+<p align="center">
+  <img src="screenshots/security.jpg" alt="Security" width="45%" />
+  <img src="screenshots/network.jpg" alt="Network" width="45%" />
+</p>
+
+### Dynamic Bar & Apps / Dynamic Bar e aplicativos
+
+<p align="center">
+  <img src="screenshots/dynamicbar.jpg" alt="Dynamic Bar" width="45%" />
+  <img src="screenshots/apps.jpg" alt="Apps" width="45%" />
 </p>
 
 ---
 
-## 📥 Download
+<p align="center">
+  <b>Made by DevHiOliveira</b><br>
+  <sub>Built for the community. Rebuilt because of the community.<br>Criada para a comunidade. Reconstruída graças à comunidade.</sub><br><br>
+  <sub>Unofficial port. Not affiliated with Motorola, Infinix or Transsion.<br>Port não oficial. Sem vínculo com Motorola, Infinix ou Transsion.</sub>
+</p>
 
-### 🔗 XOS 15.0.3.127 — EU Stable
-
-- **ROM:**  
-  👉 [Download via Google Drive](https://drive.google.com/file/d/19jCDLsc7Qcr-X1gNz12euMWKnrIVXRWR/view?usp=drive_link)
-
-- **Integrity Check:**  
-  🔑 **MD5:** `A741803AD30C3AB08B854B604C1F8FCD`  
-  *(Always verify the checksum before flashing.)*
-
-- **Extras:**  
-  📦 [Extras Folder](https://drive.google.com/drive/folders/1LqG-oSlsYm3cQ1vj0d_rR9cssBiPocjl)  
-
----
+<p align="center"><a href="#english">English</a> · <a href="#português-brasil">Português</a> · <a href="https://t.me/devhi00">DevHi</a></p>
